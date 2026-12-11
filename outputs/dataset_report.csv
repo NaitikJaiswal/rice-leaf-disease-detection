@@ -1,0 +1,161 @@
+image,path,class,width,height,mode
+healthy1212.jpg,Dataset\Healthy\healthy1212.jpg,Healthy,1600,1600,RGB
+healthy418.jpg,Dataset\Healthy\healthy418.jpg,Healthy,1600,1600,RGB
+healthy42.jpg,Dataset\Healthy\healthy42.jpg,Healthy,1600,1600,RGB
+healthy420.jpg,Dataset\Healthy\healthy420.jpg,Healthy,1600,1600,RGB
+healthy422.jpg,Dataset\Healthy\healthy422.jpg,Healthy,1600,1600,RGB
+healthy423.jpg,Dataset\Healthy\healthy423.jpg,Healthy,1600,1600,RGB
+healthy424.jpg,Dataset\Healthy\healthy424.jpg,Healthy,1600,1600,RGB
+healthy425.jpg,Dataset\Healthy\healthy425.jpg,Healthy,1600,1600,RGB
+healthy426.jpg,Dataset\Healthy\healthy426.jpg,Healthy,1600,1600,RGB
+healthy428.jpg,Dataset\Healthy\healthy428.jpg,Healthy,1600,1600,RGB
+healthy43.jpg,Dataset\Healthy\healthy43.jpg,Healthy,1600,1600,RGB
+healthy434.jpg,Dataset\Healthy\healthy434.jpg,Healthy,1600,1600,RGB
+healthy436.jpg,Dataset\Healthy\healthy436.jpg,Healthy,1600,1600,RGB
+healthy441.jpg,Dataset\Healthy\healthy441.jpg,Healthy,1600,1600,RGB
+healthy446.jpg,Dataset\Healthy\healthy446.jpg,Healthy,1600,1600,RGB
+healthy448.jpg,Dataset\Healthy\healthy448.jpg,Healthy,1600,1600,RGB
+healthy452.jpg,Dataset\Healthy\healthy452.jpg,Healthy,1600,1600,RGB
+healthy454.jpg,Dataset\Healthy\healthy454.jpg,Healthy,1600,1600,RGB
+healthy455.jpg,Dataset\Healthy\healthy455.jpg,Healthy,1600,1600,RGB
+healthy458.jpg,Dataset\Healthy\healthy458.jpg,Healthy,1600,1600,RGB
+healthy470.jpg,Dataset\Healthy\healthy470.jpg,Healthy,1600,1600,RGB
+healthy473.jpg,Dataset\Healthy\healthy473.jpg,Healthy,1600,1600,RGB
+healthy474.jpg,Dataset\Healthy\healthy474.jpg,Healthy,1600,1600,RGB
+healthy477.jpg,Dataset\Healthy\healthy477.jpg,Healthy,1600,1600,RGB
+healthy478.jpg,Dataset\Healthy\healthy478.jpg,Healthy,1600,1600,RGB
+healthy493.jpg,Dataset\Healthy\healthy493.jpg,Healthy,1600,1600,RGB
+healthy495.jpg,Dataset\Healthy\healthy495.jpg,Healthy,1600,1600,RGB
+healthy496.jpg,Dataset\Healthy\healthy496.jpg,Healthy,1600,1600,RGB
+healthy497.jpg,Dataset\Healthy\healthy497.jpg,Healthy,1600,1600,RGB
+healthy498.jpg,Dataset\Healthy\healthy498.jpg,Healthy,1600,1600,RGB
+healthy50.jpg,Dataset\Healthy\healthy50.jpg,Healthy,1600,1600,RGB
+healthy500.jpg,Dataset\Healthy\healthy500.jpg,Healthy,1600,1600,RGB
+healthy501.jpg,Dataset\Healthy\healthy501.jpg,Healthy,1600,1600,RGB
+healthy503.jpg,Dataset\Healthy\healthy503.jpg,Healthy,1600,1600,RGB
+healthy507.jpg,Dataset\Healthy\healthy507.jpg,Healthy,1600,1600,RGB
+healthy509.jpg,Dataset\Healthy\healthy509.jpg,Healthy,1600,1600,RGB
+healthy510.jpg,Dataset\Healthy\healthy510.jpg,Healthy,1600,1600,RGB
+healthy511.jpg,Dataset\Healthy\healthy511.jpg,Healthy,1600,1600,RGB
+healthy512.jpg,Dataset\Healthy\healthy512.jpg,Healthy,1600,1600,RGB
+healthy513.jpg,Dataset\Healthy\healthy513.jpg,Healthy,1600,1600,RGB
+DSC_0365.JPG,Dataset\Bacterial leaf blight\DSC_0365.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0366.jpg,Dataset\Bacterial leaf blight\DSC_0366.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0367.JPG,Dataset\Bacterial leaf blight\DSC_0367.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0370.jpg,Dataset\Bacterial leaf blight\DSC_0370.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0372.JPG,Dataset\Bacterial leaf blight\DSC_0372.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0373.JPG,Dataset\Bacterial leaf blight\DSC_0373.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0374.JPG,Dataset\Bacterial leaf blight\DSC_0374.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0375.JPG,Dataset\Bacterial leaf blight\DSC_0375.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0376.JPG,Dataset\Bacterial leaf blight\DSC_0376.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0377.JPG,Dataset\Bacterial leaf blight\DSC_0377.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0378.JPG,Dataset\Bacterial leaf blight\DSC_0378.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0379.JPG,Dataset\Bacterial leaf blight\DSC_0379.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0380.JPG,Dataset\Bacterial leaf blight\DSC_0380.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0381.JPG,Dataset\Bacterial leaf blight\DSC_0381.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0382.JPG,Dataset\Bacterial leaf blight\DSC_0382.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0383.JPG,Dataset\Bacterial leaf blight\DSC_0383.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0384.JPG,Dataset\Bacterial leaf blight\DSC_0384.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0385.jpg,Dataset\Bacterial leaf blight\DSC_0385.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0386.JPG,Dataset\Bacterial leaf blight\DSC_0386.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0388.JPG,Dataset\Bacterial leaf blight\DSC_0388.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0389.JPG,Dataset\Bacterial leaf blight\DSC_0389.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0390.JPG,Dataset\Bacterial leaf blight\DSC_0390.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0392.JPG,Dataset\Bacterial leaf blight\DSC_0392.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0393.JPG,Dataset\Bacterial leaf blight\DSC_0393.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0395.JPG,Dataset\Bacterial leaf blight\DSC_0395.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0396.JPG,Dataset\Bacterial leaf blight\DSC_0396.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0397.JPG,Dataset\Bacterial leaf blight\DSC_0397.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0398.JPG,Dataset\Bacterial leaf blight\DSC_0398.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0399.JPG,Dataset\Bacterial leaf blight\DSC_0399.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0400.JPG,Dataset\Bacterial leaf blight\DSC_0400.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0401.JPG,Dataset\Bacterial leaf blight\DSC_0401.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0402.JPG,Dataset\Bacterial leaf blight\DSC_0402.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0403.JPG,Dataset\Bacterial leaf blight\DSC_0403.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0404.JPG,Dataset\Bacterial leaf blight\DSC_0404.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0405.JPG,Dataset\Bacterial leaf blight\DSC_0405.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0406.JPG,Dataset\Bacterial leaf blight\DSC_0406.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0700.jpg,Dataset\Bacterial leaf blight\DSC_0700.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0701.jpg,Dataset\Bacterial leaf blight\DSC_0701.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0702.jpg,Dataset\Bacterial leaf blight\DSC_0702.jpg,Bacterial leaf blight,3081,897,RGB
+DSC_0703.JPG,Dataset\Bacterial leaf blight\DSC_0703.JPG,Bacterial leaf blight,3081,897,RGB
+DSC_0100.jpg,Dataset\Brown spot\DSC_0100.jpg,Brown spot,766,250,RGB
+DSC_0101.jpg,Dataset\Brown spot\DSC_0101.jpg,Brown spot,617,244,RGB
+DSC_0104.jpg,Dataset\Brown spot\DSC_0104.jpg,Brown spot,1530,371,RGB
+DSC_0105.jpg,Dataset\Brown spot\DSC_0105.jpg,Brown spot,1480,279,RGB
+DSC_0106.jpg,Dataset\Brown spot\DSC_0106.jpg,Brown spot,1504,323,RGB
+DSC_0107.jpg,Dataset\Brown spot\DSC_0107.jpg,Brown spot,765,224,RGB
+DSC_0108.jpg,Dataset\Brown spot\DSC_0108.jpg,Brown spot,763,268,RGB
+DSC_0109.jpg,Dataset\Brown spot\DSC_0109.jpg,Brown spot,699,197,RGB
+DSC_0110.jpg,Dataset\Brown spot\DSC_0110.jpg,Brown spot,456,124,RGB
+DSC_0111.jpg,Dataset\Brown spot\DSC_0111.jpg,Brown spot,316,127,RGB
+DSC_0112.jpg,Dataset\Brown spot\DSC_0112.jpg,Brown spot,427,193,RGB
+DSC_0113.jpg,Dataset\Brown spot\DSC_0113.jpg,Brown spot,768,514,RGB
+DSC_0114.jpg,Dataset\Brown spot\DSC_0114.jpg,Brown spot,296,88,RGB
+DSC_0115.jpg,Dataset\Brown spot\DSC_0115.jpg,Brown spot,286,92,RGB
+DSC_0116.jpg,Dataset\Brown spot\DSC_0116.jpg,Brown spot,340,94,RGB
+DSC_0117.jpg,Dataset\Brown spot\DSC_0117.jpg,Brown spot,467,104,RGB
+DSC_0118.jpg,Dataset\Brown spot\DSC_0118.jpg,Brown spot,359,168,RGB
+DSC_0119.jpg,Dataset\Brown spot\DSC_0119.jpg,Brown spot,311,170,RGB
+DSC_0121.jpg,Dataset\Brown spot\DSC_0121.jpg,Brown spot,1200,900,RGB
+DSC_0292.JPG,Dataset\Brown spot\DSC_0292.JPG,Brown spot,3081,897,RGB
+DSC_0295.JPG,Dataset\Brown spot\DSC_0295.JPG,Brown spot,3081,897,RGB
+DSC_0296.jpg,Dataset\Brown spot\DSC_0296.jpg,Brown spot,3081,897,RGB
+DSC_0299.JPG,Dataset\Brown spot\DSC_0299.JPG,Brown spot,3081,897,RGB
+DSC_0300.JPG,Dataset\Brown spot\DSC_0300.JPG,Brown spot,3081,897,RGB
+DSC_0301.JPG,Dataset\Brown spot\DSC_0301.JPG,Brown spot,3081,897,RGB
+DSC_0302.JPG,Dataset\Brown spot\DSC_0302.JPG,Brown spot,3081,897,RGB
+DSC_0303.JPG,Dataset\Brown spot\DSC_0303.JPG,Brown spot,3081,897,RGB
+DSC_0304.JPG,Dataset\Brown spot\DSC_0304.JPG,Brown spot,3081,897,RGB
+DSC_0305.JPG,Dataset\Brown spot\DSC_0305.JPG,Brown spot,3081,897,RGB
+DSC_0306.JPG,Dataset\Brown spot\DSC_0306.JPG,Brown spot,3081,897,RGB
+DSC_0307.JPG,Dataset\Brown spot\DSC_0307.JPG,Brown spot,3081,897,RGB
+DSC_0323.JPG,Dataset\Brown spot\DSC_0323.JPG,Brown spot,3081,897,RGB
+DSC_0324.JPG,Dataset\Brown spot\DSC_0324.JPG,Brown spot,3081,897,RGB
+DSC_0325.JPG,Dataset\Brown spot\DSC_0325.JPG,Brown spot,3081,897,RGB
+DSC_0329.jpg,Dataset\Brown spot\DSC_0329.jpg,Brown spot,3081,897,RGB
+DSC_0332.JPG,Dataset\Brown spot\DSC_0332.JPG,Brown spot,3081,897,RGB
+DSC_0333.JPG,Dataset\Brown spot\DSC_0333.JPG,Brown spot,3081,897,RGB
+DSC_0337.JPG,Dataset\Brown spot\DSC_0337.JPG,Brown spot,3081,897,RGB
+DSC_0391.jpg,Dataset\Brown spot\DSC_0391.jpg,Brown spot,3081,897,RGB
+DSC_0394.jpg,Dataset\Brown spot\DSC_0394.jpg,Brown spot,3081,897,RGB
+DSC_0293.JPG,Dataset\Leaf smut\DSC_0293.JPG,Leaf smut,3081,897,RGB
+DSC_0308.JPG,Dataset\Leaf smut\DSC_0308.JPG,Leaf smut,3081,897,RGB
+DSC_0309.JPG,Dataset\Leaf smut\DSC_0309.JPG,Leaf smut,3081,897,RGB
+DSC_0310.JPG,Dataset\Leaf smut\DSC_0310.JPG,Leaf smut,3081,897,RGB
+DSC_0312.JPG,Dataset\Leaf smut\DSC_0312.JPG,Leaf smut,3081,897,RGB
+DSC_0313.JPG,Dataset\Leaf smut\DSC_0313.JPG,Leaf smut,3081,897,RGB
+DSC_0314.JPG,Dataset\Leaf smut\DSC_0314.JPG,Leaf smut,3081,897,RGB
+DSC_0315.jpg,Dataset\Leaf smut\DSC_0315.jpg,Leaf smut,3081,897,RGB
+DSC_0316.JPG,Dataset\Leaf smut\DSC_0316.JPG,Leaf smut,3081,897,RGB
+DSC_0317.JPG,Dataset\Leaf smut\DSC_0317.JPG,Leaf smut,3081,897,RGB
+DSC_0318.JPG,Dataset\Leaf smut\DSC_0318.JPG,Leaf smut,3081,897,RGB
+DSC_0319.jpg,Dataset\Leaf smut\DSC_0319.jpg,Leaf smut,3081,897,RGB
+DSC_0320.JPG,Dataset\Leaf smut\DSC_0320.JPG,Leaf smut,3081,897,RGB
+DSC_0321.JPG,Dataset\Leaf smut\DSC_0321.JPG,Leaf smut,3081,897,RGB
+DSC_0322.jpg,Dataset\Leaf smut\DSC_0322.jpg,Leaf smut,3081,897,RGB
+DSC_0327.JPG,Dataset\Leaf smut\DSC_0327.JPG,Leaf smut,3081,897,RGB
+DSC_0328.jpg,Dataset\Leaf smut\DSC_0328.jpg,Leaf smut,3081,897,RGB
+DSC_0330.jpg,Dataset\Leaf smut\DSC_0330.jpg,Leaf smut,3081,897,RGB
+DSC_0331.JPG,Dataset\Leaf smut\DSC_0331.JPG,Leaf smut,3081,897,RGB
+DSC_0335.JPG,Dataset\Leaf smut\DSC_0335.JPG,Leaf smut,3081,897,RGB
+DSC_0336.jpg,Dataset\Leaf smut\DSC_0336.jpg,Leaf smut,3081,897,RGB
+DSC_0338.JPG,Dataset\Leaf smut\DSC_0338.JPG,Leaf smut,3081,897,RGB
+DSC_0339.jpg,Dataset\Leaf smut\DSC_0339.jpg,Leaf smut,3081,897,RGB
+DSC_0500.jpg,Dataset\Leaf smut\DSC_0500.jpg,Leaf smut,376,80,RGB
+DSC_0501.jpg,Dataset\Leaf smut\DSC_0501.jpg,Leaf smut,367,73,RGB
+DSC_0502.jpg,Dataset\Leaf smut\DSC_0502.jpg,Leaf smut,301,71,RGB
+DSC_0503.jpg,Dataset\Leaf smut\DSC_0503.jpg,Leaf smut,614,409,RGB
+DSC_0504.jpg,Dataset\Leaf smut\DSC_0504.jpg,Leaf smut,250,200,RGB
+DSC_0505.jpg,Dataset\Leaf smut\DSC_0505.jpg,Leaf smut,946,255,RGB
+DSC_0506.jpg,Dataset\Leaf smut\DSC_0506.jpg,Leaf smut,948,233,RGB
+DSC_0507.jpg,Dataset\Leaf smut\DSC_0507.jpg,Leaf smut,948,211,RGB
+DSC_0508.jpg,Dataset\Leaf smut\DSC_0508.jpg,Leaf smut,4160,2340,RGB
+DSC_0509.jpg,Dataset\Leaf smut\DSC_0509.jpg,Leaf smut,3081,897,RGB
+DSC_0510.jpg,Dataset\Leaf smut\DSC_0510.jpg,Leaf smut,537,216,RGB
+DSC_0511.jpg,Dataset\Leaf smut\DSC_0511.jpg,Leaf smut,503,174,RGB
+DSC_0512.jpg,Dataset\Leaf smut\DSC_0512.jpg,Leaf smut,250,200,RGB
+DSC_0513.jpg,Dataset\Leaf smut\DSC_0513.jpg,Leaf smut,510,383,RGB
+DSC_0514.jpg,Dataset\Leaf smut\DSC_0514.jpg,Leaf smut,565,233,RGB
+DSC_0515.jpg,Dataset\Leaf smut\DSC_0515.jpg,Leaf smut,562,217,RGB
+DSC_0516.jpg,Dataset\Leaf smut\DSC_0516.jpg,Leaf smut,741,291,RGB
